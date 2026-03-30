@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin – FR SIGNATURE AUTO</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/style.css">
+  <script>
+    tailwind.config = {
+      theme: { extend: { colors: { primary: "#e10600", secondary: "#1a1a1a", dark: "#0a0a0a" } } }
+    }
+  </script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+
+  <!-- Header -->
+  <header class="bg-secondary text-white py-4 shadow-lg">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <div class="flex items-center space-x-3">
+        <div class="w-9 h-9 bg-primary rounded-full flex items-center justify-center">
+          <span class="text-white font-bold">FR</span>
+        </div>
+        <div>
+          <h1 class="font-bold text-lg">FR SIGNATURE AUTO — Admin</h1>
+          <p class="text-xs text-gray-400">Gestion des réservations</p>
+        </div>
+      </div>
+      <a href="/" class="text-sm text-gray-300 hover:text-white transition-colors">
+        <i class="fas fa-arrow-left mr-1"></i> Retour au site
+      </a>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-8">
+
+    <!-- Stats row -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8" id="stats-row">
+      <div class="bg-white rounded-xl p-6 shadow text-center">
+        <p class="text-4xl font-bold text-gray-800" id="stat-total">—</p>
+        <p class="text-gray-500 mt-1">Total réservations</p>
+      </div>
+      <div class="bg-white rounded-xl p-6 shadow text-center">
+        <p class="text-4xl font-bold text-yellow-600" id="stat-pending">—</p>
+        <p class="text-gray-500 mt-1">En attente</p>
+      </div>
+      <div class="bg-white rounded-xl p-6 shadow text-center">
+        <p class="text-4xl font-bold text-green-600" id="stat-confirmed">—</p>
+        <p class="text-gray-500 mt-1">Confirmées</p>
+      </div>
+    </div>
+
+    <!-- Reservations table -->
+    <div class="bg-white rounded-xl shadow overflow-hidden">
+      <div class="p-6 border-b flex justify-between items-center">
+        <h2 class="text-xl font-bold text-gray-800">Toutes les Réservations</h2>
+        <button onclick="loadReservations()" class="text-sm text-primary hover:underline">
+          <i class="fas fa-sync-alt mr-1"></i> Actualiser
+        </button>
+      </div>
+
+      <div id="table-container" class="overflow-x-auto">
+        <div class="text-center py-12 text-gray-400">
+          <i class="fas fa-spinner fa-spin text-3xl"></i>
+          <p class="mt-2">Chargement...</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>

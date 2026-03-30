@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <base target="_self">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FR SIGNATURE AUTO | Faniry Raolison - Automotive & Motorsport Photography</title>
+  <meta name="description" content="Photographe automobile et motorsport professionnel par Faniry Raolison. Capturant la vitesse, la puissance et la beauté des événements motorsport.">
+  <meta name="keywords" content="photographie automobile, photographe motorsport, événement, voiture, course, Faniry Raolison, FR SIGNATURE AUTO, Madagascar">
+  <meta name="author" content="Faniry Raolison">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#e10600",
+            secondary: "#1a1a1a",
+            accent: "#ffd700",
+            dark: "#0a0a0a",
+            light: "#f8f8f8"
+          },
+          fontFamily: {
+            'montserrat': ['Montserrat', 'sans-serif'],
+            'roboto': ['Roboto', 'sans-serif']
+          },
+          animation: {
+            'fade-in': 'fadeIn 0.8s ease-in-out',
+            'slide-up': 'slideUp 0.6s ease-out'
+          },
+          keyframes: {
+            fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+            slideUp: { '0%': { transform: 'translateY(20px)', opacity: '0' }, '100%': { transform: 'translateY(0)', opacity: '1' } }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="min-h-screen bg-white font-roboto text-gray-800">
+
+  <!-- ── Navigation ─────────────────────────────────────────────────────── -->
+  <header class="fixed w-full bg-white/95 backdrop-blur-sm shadow-md z-50">
+    <nav class="container mx-auto px-4 py-4">
+      <div class="flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+          <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+            <span class="text-white font-bold text-xl">FR</span>
+          </div>
+          <div>
+            <h1 class="logo-text text-xl text-secondary">FR SIGNATURE AUTO</h1>
+            <p class="text-xs text-gray-500">Faniry Raolison Photography</p>
+          </div>
+        </div>
+
+        <div class="hidden md:flex space-x-8">
+          <a href="#home"      class="nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">Accueil</a>
+          <a href="#portfolio" class="nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">Portfolio</a>
+          <a href="#about"     class="nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">À propos</a>
+          <a href="#contact"   class="nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">Contact</a>
+          <a href="/admin.html" class="text-gray-400 hover:text-primary font-medium transition-colors duration-300 text-sm">Admin</a>
+        </div>
+
+        <button id="mobile-menu-btn" class="md:hidden text-gray-700">
+          <i class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 border-t border-gray-200">
+        <div class="flex flex-col space-y-4 mt-4">
+          <a href="#home"      class="nav-link text-gray-700 hover:text-primary font-medium py-2">Accueil</a>
+          <a href="#portfolio" class="nav-link text-gray-700 hover:text-primary font-medium py-2">Portfolio</a>
+          <a href="#about"     class="nav-link text-gray-700 hover:text-primary font-medium py-2">À propos</a>
+          <a href="#contact"   class="nav-link text-gray-700 hover:text-primary font-medium py-2">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ── Hero Section ───────────────────────────────────────────────────── -->
+  <section id="home" class="pt-24 pb-16 md:pt-32 md:pb-24 hero-gradient text-white">
+    <div class="container mx-auto px-4">
+      <div class="max-w-4xl mx-auto text-center animate-fade-in">
+        <div class="mb-8">
+          <div class="inline-block p-4 bg-white/10 backdrop-blur-sm rounded-full mb-6">
+            <div class="w-24 h-24 bg-primary rounded-full flex items-center justify-center mx-auto">
+              <span class="text-white font-bold text-3xl">FR</span>
+            </div>
+          </div>
+          <h2 class="text-4xl md:text-5xl font-montserrat font-bold mb-4">Faniry "FR" Raolison</h2>
+          <h3 class="text-2xl md:text-3xl font-medium mb-6 text-accent">Photographe Automobile & Motorsport</h3>
+          <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto opacity-90">
+            Capturer la vitesse, la puissance et la beauté des événements motorsport. Chaque photo raconte une histoire de passion, de précision et de performance.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="#portfolio" class="bg-primary hover:bg-red-700 text-white font-medium py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg">
+            Voir Mon Travail
+          </a>
+          <a href="#contact" class="bg-transparent border-2 border-white hover:bg-white/20 text-white font-medium py-3 px-8 rounded-full transition-all duration-300">
+            Réserver une Session
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Portfolio Section ──────────────────────────────────────────────── -->
+  <section id="portfolio" class="py-16 bg-light">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12 animate-slide-up">
+        <h2 class="section-title text-3xl md:text-4xl font-montserrat font-bold text-secondary mb-4">Portfolio</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Une sélection de mes meilleurs travaux lors de divers événements automobiles et motorsport</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="flex justify-center mb-10">
+        <div class="inline-flex flex-wrap justify-center gap-2 bg-white p-2 rounded-full shadow-sm">
+          <button class="filter-btn active px-5 py-2 rounded-full bg-primary text-white font-medium transition-all duration-300" data-filter="all">Tous</button>
+          <button class="filter-btn px-5 py-2 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium transition-all duration-300" data-filter="racing">Course</button>
+          <button class="filter-btn px-5 py-2 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium transition-all duration-300" data-filter="cars">Voitures</button>
+          <button class="filter-btn px-5 py-2 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium transition-all duration-300" data-filter="events">Événements</button>
+          <button class="filter-btn px-5 py-2 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium transition-all duration-300" data-filter="details">Détails</button>
+        </div>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolio-grid">
+        <!-- Chargement dynamique via API -->
+        <div class="col-span-3 text-center py-12 text-gray-400">
+          <i class="fas fa-spinner fa-spin text-3xl mb-4"></i>
+          <p>Chargement du portfolio...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── About Section ──────────────────────────────────────────────────── -->
+  <section id="about" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-12 animate-slide-up">
+          <h2 class="section-title text-3xl md:text-4xl font-montserrat font-bold text-secondary mb-4">À Propos</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="animate-fade-in">
+            <div class="relative">
+              <img src="https://picsum.photos/500/600?random=10" alt="Faniry Raolison - Photographe Automobile"
+                   class="w-full rounded-lg shadow-xl image-hover" loading="lazy">
+              <div class="absolute -bottom-4 -right-4 bg-primary text-white p-4 rounded-lg shadow-lg">
+                <p class="font-bold text-lg">10+ Ans</p>
+                <p class="text-sm">d'Expérience</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="animate-slide-up">
+            <h3 class="text-2xl font-montserrat font-bold mb-6 text-secondary">L'Homme Derrière FR SIGNATURE AUTO</h3>
+            <div class="space-y-4 text-gray-700">
+              <p>
+                Bonjour, je suis Faniry Raolison, mais dans le monde du motorsport, on m'appelle "FR". Ma passion pour la photographie automobile a commencé il y a plus d'une décennie lors de mon premier événement de course.
+              </p>
+              <p>
+                <strong>FR SIGNATURE AUTO</strong> représente mon approche unique de la photographie automobile. Il ne s'agit pas seulement de prendre des photos de voitures ; il s'agit de capturer l'essence de la machine, l'émotion de la course et l'histoire derrière chaque véhicule.
+              </p>
+              <p>
+                Je me spécialise dans les événements motorsport, les salons de voitures et la photographie de marques automobiles. Mon travail a été présenté dans des magazines automobiles et des campagnes de marque.
+              </p>
+            </div>
+
+            <div class="mt-8 grid grid-cols-2 gap-4">
+              <div class="bg-gray-50 p-4 rounded-lg">
+                <div class="text-primary text-2xl mb-2"><i class="fas fa-trophy"></i></div>
+                <h4 class="font-bold mb-1">Primé</h4>
+                <p class="text-sm text-gray-600">Plusieurs prix de photographie</p>
+              </div>
+              <div class="bg-gray-50 p-4 rounded-lg">
+                <div class="text-primary text-2xl mb-2"><i class="fas fa-calendar-alt"></i></div>
+                <h4 class="font-bold mb-1">100+ Événements</h4>
+                <p class="text-sm text-gray-600">Couverts dans le monde</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Testimonials ───────────────────────────────────────────────────── -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="section-title text-3xl md:text-4xl font-montserrat font-bold text-secondary mb-4">Témoignages</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Ce que mes clients disent de travailler avec FR SIGNATURE AUTO</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div class="bg-white p-6 rounded-lg shadow-md">
+          <div class="flex items-center mb-4">
+            <div class="w-12 h-12 bg-gray-200 rounded-full overflow-hidden mr-4">
+              <img src="https://picsum.photos/100?random=20" alt="Client" class="w-full h-full object-cover" loading="lazy">
+            </div>
+            <div>
+              <h4 class="font-bold">Alexandre Martin</h4>
+              <p class="text-sm text-gray-500">Directeur d'équipe de course</p>
+            </div>
+          </div>
+          <p class="text-gray-700 italic">"Le travail de Faniry capture l'âme de notre équipe. Ses photos racontent notre histoire mieux que les mots."</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-md">
+          <div class="flex items-center mb-4">
+            <div class="w-12 h-12 bg-gray-200 rounded-full overflow-hidden mr-4">
+              <img src="https://picsum.photos/100?random=21" alt="Client" class="w-full h-full object-cover" loading="lazy">
+            </div>
+            <div>
+              <h4 class="font-bold">Sophie Renault</h4>
+              <p class="text-sm text-gray-500">Directrice de marque automobile</p>
+            </div>
+          </div>
+          <p class="text-gray-700 italic">"Le style signature FR est inimitable. Professionnel, dynamique et dépassant toujours les attentes."</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-md">
+          <div class="flex items-center mb-4">
+            <div class="w-12 h-12 bg-gray-200 rounded-full overflow-hidden mr-4">
+              <img src="https://picsum.photos/100?random=22" alt="Client" class="w-full h-full object-cover" loading="lazy">
+            </div>
+            <div>
+              <h4 class="font-bold">Thomas Weber</h4>
+              <p class="text-sm text-gray-500">Collectionneur de voitures</p>
+            </div>
+          </div>
+          <p class="text-gray-700 italic">"Faniry a transformé ma collection en art. Chaque photo est un chef-d'œuvre qui préserve l'histoire automobile."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact / Réservation ──────────────────────────────────────────── -->
+  <section id="contact" class="py-16 bg-secondary text-white">
+    <div class="container mx-auto px-4">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+          <h2 class="section-title text-3xl md:text-4xl font-montserrat font-bold mb-4">Réserver une Session</h2>
+          <p class="text-gray-300 max-w-2xl mx-auto">Prêt à capturer votre histoire automobile ? Créons quelque chose d'exceptionnel ensemble.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <!-- Contact info -->
+          <div class="animate-fade-in">
+            <h3 class="text-2xl font-montserrat font-bold mb-6">Informations de Contact</h3>
+            <div class="space-y-6">
+              <div class="flex items-start">
+                <div class="text-primary text-xl mr-4 mt-1"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <h4 class="font-bold mb-1">Email</h4>
+                  <p class="text-gray-300">contact@frsignatureauto.com</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="text-primary text-xl mr-4 mt-1"><i class="fas fa-phone"></i></div>
+                <div>
+                  <h4 class="font-bold mb-1">Téléphone / WhatsApp</h4>
+                  <p class="text-gray-300">+261 XX XXX XX XX</p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="text-primary text-xl mr-4 mt-1"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <h4 class="font-bold mb-1">Localisation</h4>
+                  <p class="text-gray-300">Antananarivo, Madagascar</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-8">
+              <h4 class="font-bold mb-4">Suivez FR SIGNATURE AUTO</h4>
+              <div class="flex space-x-4">
+                <a href="#" class="social-link w-10 h-10 bg-white/10 hover:bg-primary rounded-full flex items-center justify-center transition-colors duration-300">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link w-10 h-10 bg-white/10 hover:bg-primary rounded-full flex items-center justify-center transition-colors duration-300">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link w-10 h-10 bg-white/10 hover:bg-primary rounded-full flex items-center justify-center transition-colors duration-300">
+                  <i class="fab fa-twitter"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Booking form -->
+          <div class="animate-slide-up">
+            <!-- Notification area -->
+            <div id="form-notification" class="hidden mb-4 p-4 rounded-lg text-sm font-medium"></div>
+
+            <form id="contact-form" class="bg-white/10 backdrop-blur-sm p-6 rounded-lg">
+              <div class="mb-4">
+                <label for="name" class="block mb-2 font-medium">Nom complet *</label>
+                <input type="text" id="name" required
+                  class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-primary transition-colors duration-300"
+                  placeholder="Votre nom">
+              </div>
+
+              <div class="mb-4">
+                <label for="email" class="block mb-2 font-medium">Email *</label>
+                <input type="email" id="email" required
+                  class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-primary transition-colors duration-300"
+                  placeholder="votre@email.com">
+              </div>
+
+              <div class="mb-4">
+                <label for="phone" class="block mb-2 font-medium">Téléphone / WhatsApp</label>
+                <input type="tel" id="phone"
+                  class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-primary transition-colors duration-300"
+                  placeholder="+261 XX XXX XX XX">
+              </div>
+
+              <div class="mb-4">
+                <label for="event-type" class="block mb-2 font-medium">Type d'événement *</label>
+                <select id="event-type" required
+                  class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white focus:outline-none focus:border-primary transition-colors duration-300">
+                  <option value="" class="text-gray-800">Sélectionner le type</option>
+                  <option value="racing"    class="text-gray-800">Événement de course</option>
+                  <option value="car-show"  class="text-gray-800">Salon automobile</option>
+                  <option value="brand"     class="text-gray-800">Photographie de marque</option>
+                  <option value="private"   class="text-gray-800">Collection privée</option>
+                  <option value="other"     class="text-gray-800">Autre</option>
+                </select>
+              </div>
+
+              <div class="mb-4">
+                <label for="event-date" class="block mb-2 font-medium">Date souhaitée</label>
+                <input type="date" id="event-date"
+                  class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white focus:outline-none focus:border-primary transition-colors duration-300">
+              </div>
+
+              <div class="mb-4">
+                <label for="location" class="block mb-2 font-medium">Lieu</label>
+                <input type="text" id="location"
+                  class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-primary transition-colors duration-300"
+                  placeholder="Ville, circuit, adresse...">
+              </div>
+
+              <div class="mb-6">
+                <label for="message" class="block mb-2 font-medium">Message</label>
+                <textarea id="message" rows="4"
+                  class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-primary transition-colors duration-300"
+                  placeholder="Décrivez votre projet..."></textarea>
+              </div>
+
+              <button type="submit" id="submit-btn"
+                class="w-full bg-primary hover:bg-red-700 text-white font-medium py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105">
+                <span id="btn-text">Envoyer la Demande</span>
+                <span id="btn-loading" class="hidden"><i class="fas fa-spinner fa-spin mr-2"></i>Envoi en cours...</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ─────────────────────────────────────────────────────────── -->
+  <footer class="bg-dark text-white py-8">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+          <div class="flex items-center space-x-3">
+            <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+              <span class="text-white font-bold text-xl">FR</span>
+            </div>
+            <div>
+              <h3 class="logo-text text-xl">FR SIGNATURE AUTO</h3>
+              <p class="text-sm text-gray-400">Faniry Raolison Photography</p>
+            </div>
+          </div>
+        </div>
+        <div class="text-center md:text-right">
+          <p class="text-gray-400 mb-2">&copy; <span id="current-year"></span> FR SIGNATURE AUTO. Tous droits réservés.</p>
+          <p class="text-gray-500 text-sm">Capturer la passion automobile depuis 2013</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

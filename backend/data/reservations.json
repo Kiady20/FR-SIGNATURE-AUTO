@@ -1,0 +1,16 @@
+{
+  "reservations": [
+    {
+      "id": "5919fd9d-9bdf-4c49-9ffa-2ced77c18d23",
+      "name": "Rafa Ny Hery Kiady Henik'Haja",
+      "email": "kiadyhenikhaja@gmail.com",
+      "phone": "+261381533667",
+      "eventType": "car-show",
+      "eventDate": "2002-08-15",
+      "location": "Analakely",
+      "message": "C'est un projet simple",
+      "status": "pending",
+      "createdAt": "2026-03-30T17:14:53.669Z"
+    }
+  ]
+}

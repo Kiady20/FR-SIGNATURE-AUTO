@@ -1,0 +1,67 @@
+{
+  "portfolio": [
+    {
+      "id": 1,
+      "category": "racing",
+      "title": "Track Action",
+      "description": "High-speed cornering at Circuit Paul Ricard",
+      "image": "https://picsum.photos/600/400?random=1"
+    },
+    {
+      "id": 2,
+      "category": "cars",
+      "title": "Classic Beauty",
+      "description": "Vintage Porsche 911 at sunset",
+      "image": "https://picsum.photos/600/400?random=2"
+    },
+    {
+      "id": 3,
+      "category": "events",
+      "title": "24 Hours of Le Mans",
+      "description": "Night racing under the lights",
+      "image": "https://picsum.photos/600/400?random=3"
+    },
+    {
+      "id": 4,
+      "category": "details",
+      "title": "Engine Detail",
+      "description": "V8 engine close-up",
+      "image": "https://picsum.photos/600/400?random=4"
+    },
+    {
+      "id": 5,
+      "category": "racing",
+      "title": "Start Line",
+      "description": "Formula 1 race start",
+      "image": "https://picsum.photos/600/400?random=5"
+    },
+    {
+      "id": 6,
+      "category": "cars",
+      "title": "Supercar Series",
+      "description": "Lamborghini Aventador",
+      "image": "https://picsum.photos/600/400?random=6"
+    },
+    {
+      "id": 7,
+      "category": "events",
+      "title": "Rally Championship",
+      "description": "Dirt track action",
+      "image": "https://picsum.photos/600/400?random=7"
+    },
+    {
+      "id": 8,
+      "category": "details",
+      "title": "Carbon Fiber",
+      "description": "Detailed shot of carbon fiber weave",
+      "image": "https://picsum.photos/600/400?random=8"
+    },
+    {
+      "id": 9,
+      "category": "racing",
+      "title": "Pit Stop",
+      "description": "Team coordination during pit stop",
+      "image": "https://picsum.photos/600/400?random=9"
+    }
+  ]
+}

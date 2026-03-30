@@ -1,0 +1,72 @@
+/* ── FR SIGNATURE AUTO - Custom Styles ─────────────────────────────────── */
+
+.hero-gradient {
+  background: linear-gradient(135deg, rgba(10,10,10,0.95) 0%, rgba(225,6,0,0.8) 100%);
+}
+
+.image-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.image-hover:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.logo-text {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.section-title {
+  position: relative;
+  display: inline-block;
+}
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background-color: #e10600;
+}
+
+/* Portfolio card animation */
+.portfolio-item {
+  animation: fadeIn 0.4s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Form select fix in dark background */
+select option {
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+/* Notification styles */
+.notif-success {
+  background-color: rgba(16, 185, 129, 0.2);
+  border: 1px solid rgba(16, 185, 129, 0.5);
+  color: #6ee7b7;
+}
+.notif-error {
+  background-color: rgba(239, 68, 68, 0.2);
+  border: 1px solid rgba(239, 68, 68, 0.5);
+  color: #fca5a5;
+}
+
+/* Admin table */
+.status-badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.status-pending   { background: #fef3c7; color: #92400e; }
+.status-confirmed { background: #d1fae5; color: #065f46; }
+.status-cancelled { background: #fee2e2; color: #991b1b; }
